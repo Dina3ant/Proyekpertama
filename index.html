@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Belajar Dasar Gemini</title>
+    
+    <style>
+        .kartu {
+            background-color: #f5f5f5; 
+            border: 1px solid #ccc;  
+            width: 300px; 
+         padding: 15px;   
+        margin-bottom: 20px;
+        background-color: blue;} 
+         #kartu-khusus{background-color: red;/* 1. Jarak Internal (Padding) */
+            /* 2. Jarak Eksternal Ke Bawah (Margin-bottom) */
+        }
+    </style>
+    
+</head>
+<body>
+    
+    <body>
+    <h1>Dashboard Status Proyek</h1>
+    
+    <p id="status-teks">Status: Belum Terdeteksi</p> 
+    
+    <button onclick="cekStatus()">Cek Status</button>
+<script>
+    function cekStatus() {
+        // 1. Variabel dan Logika
+        const persentaseSelesai = 40; // Angka ini bisa diubah
+        
+        // 2. Temukan Elemen yang akan diubah (DOM Manipulation)
+        const elemenStatus = document.getElementById("status-teks");
+
+        // 3. Logika IF/ELSE
+        if (persentaseSelesai > 100) {
+            elemenStatus.innerText = "Status: PROYEK SELESAI!";
+            elemenStatus.style.color = "green";
+        } else if (persentaseSelesai >= 50) {
+            elemenStatus.innerText = "Status: Sedang Berjalan (Lebih dari Separuh)";
+            elemenStatus.style.color = "orange";
+        } else {
+            elemenStatus.innerText = "Status: Baru Dimulai (Di bawah 50%)";
+            elemenStatus.style.color = "red";
+        }
+    }
+</script>
+</body>
+    
+</body>
+</html>
